@@ -1,0 +1,19 @@
+# creator-session-ingest-api
+
+> Typed Node service where a captcha-gated email signup issues a server-side session that guards media asset ingestion and creator delivery.
+
+## What this repository proves
+
+User outcome: Signup, login and per-request session checks without a user table, in front of a real asset-ingest workflow.
+Use case: session-guarded upload API
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.captcha.verify`
+
+Infrai capabilities used: captcha.verify
+Runnable entry points: see README.md
+Verification sources: `src/ingest_pipeline.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
